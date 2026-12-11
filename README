@@ -1,3 +1,7 @@
+Projeto Final de fundamentos de programação, onde se faz o LBP (Local Binary Patterns), de imagens e gera um csv que é usado para treinar
+modelo e foi verificado sua nível de acertos
+
+
 EXECUÇÃO:
 
 -> Posicionar todos os arquivos .pgm na pasta de inputs, em Final-Project/input/
